@@ -1,0 +1,7 @@
+{
+  "resources/js/app.js": {
+    "file": "assets/app.123456.js",
+    "isEntry": true,
+    "src": "resources/js/app.js"
+  }
+}
